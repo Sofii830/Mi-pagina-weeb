@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html>
+    <head>
+<tittle>Perfil Personal</tittle>
+<link rel="stylesheet" type="text/css" href="style.css" />
+<style type="text/css">
+
+    * {
+        padding:0px;
+        margin:0px;
+
+}
+
+     #header {
+        margin:auto;
+        width:500px;
+        font-family:Arial, Helvetica, sans-serif;
+        }
+
+ul, ol {
+    list-style:none;
+     }
+
+.nav li a {  
+    background-color:#000;
+    color:#eb76e1;
+    text-decoration:none;
+    padding:10px 15px;
+    display:block;
+}
+
+.nav li a:hover { 
+    background-color:#434343;
+
+}
+
+
+.nav > li {
+    float:left;
+}
+
+.nav li ul {
+    display:none;
+    position:absolute;
+    min-width:140px;
+}
+
+.nav li:hover > ul {
+    display:block;
+}
+
+.nav li ul li {
+    position:relative;
+}
+
+.nav li ul li ul {
+    right:-140px;
+    top:0px;
+}
+
+
+
+</style>
+    </head>
+<body>
+
+<div id="header">
+
+    <ul class="nav">
+        <li><a href="">Inicio</a></li>
+
+        <li><a href="">Servicio</a>
+        <ul>
+            <li><a href="">Submenu 1</a></li>
+            <li><a href="">Submenu 2</a></li>
+            <li><a href="">Submenu 3</a></li>
+            <li><a href="">Submenu 4</a>
+             <ul>
+             <li><a href="">Submenu 1</a></li>
+             <li><a href="">Submenu 2</a></li>
+             <li><a href="">Submenu 3</a></li>
+             <li><a href="">Submenu 4</a>
+                <ul>
+             <li><a href="">Submenu 1</a></li>
+             <li><a href="">Submenu 2</a></li>
+             <li><a href="">Submenu 3</a></li>
+             <li><a href="">Submenu 4</a></li>
+             </ul>
+            </li>
+             </ul>
+                
+            </li>
+        </ul>
+        </li>
+
+        <li><a href="">Acerca de</a>
+        <ul>
+            <li><a href="">Submenu 1</a></li>
+             <li><a href="">Submenu 2</a></li>
+              <li><a href="">Submenu 3</a></li>
+               <li><a href="">Submenu 4</a></li>
+        </ul>
+        </li>
+
+
+        <li><a href="">Contactos</a></li>
+
+    </ul>
+</div>
+
+
+
+
+
+
+
+
+
+    <section id="datPer">
+     <h1 class="Encabezado">Datos Personales</h1>
+        <h2>Emily Sofia Parra Acosta</h2>
+        <p>Edad:14</p>
+        <p>Aficciones:estetica, leer, estudiar</p>
+    </section>
+    <section id="perAcademic">
+        <h1 class="Encabezado">Perfil Academico</h1>
+        <h2>NomEscuela:Paraiso de Mnuela Beltran</h2>
+        <p>Grado:902</p>
+        <p>MatFav:Biologia, Ingles, Informatica, Matematicas</p>
+    </section>
+    <section id="perPuesto">
+        <h1 class="Encabezado">Perfil Puesto</h1>
+        <p>ExpLaboral:Veterinaria, estetica, ventas, gastronomia</p>
+    </section>
+</body>
+</html>

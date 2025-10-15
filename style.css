@@ -1,0 +1,56 @@
+body{
+    
+   background-color: lightgrey;
+  color: rgb(45, 45, 68);
+  text-align-last: center;
+  font-family: Georgia, serif;
+  font-size: 15px;
+  color: rgb(17, 5, 5);
+
+}
+section{
+    background: #36dbf8;
+    border-radius: 2rem;
+    padding: 2%;
+    height: 200px;
+  width: 50%;
+  background-color: rgb(30, 165, 189);
+  color: rgb(139, 10, 179);
+  outline-style: outset;
+  outline-color: green;
+}
+#perAcademic{
+    background: #89b8ff;
+    border: 5px solid rgb(0, 225, 255);
+     font-family: Arial, Helvetica, sans-serif;
+     margin: 25px 50px;
+     color: rgb(10, 29, 31);
+     outline-style: outset;
+  outline-color: rgb(216, 13, 125);
+   }
+#perPuesto{
+    background: rgb(18, 111, 148)
+ font-family: Arial, Helvetica, sans-serif;
+ overflow: hidden;
+ color: red;
+ outline-style: outset;
+  outline-color: pink;
+    }
+.Encabezado{
+    background: #00aeff;
+    background-color: rgba(208, 86, 245, 0.904);
+  color: white;
+ text-align-last: center;
+ border-style: dotted dashed solid double;
+ text-shadow: 2px 2px;
+ text-shadow: 2px 2px rgb(70, 9, 238);
+text-shadow: 0 0 3px #ff0000, 0 0 5px #0000ff;
+transition: width 2s, height 4s, background-color 3s;
+ font-family: "Lucida Console", "Courier New", monospace;
+  border-top-style: dotted;
+  border-right-style: solid;
+  border-bottom-style: dotted;
+  border-left-style: solid;
+ 
+}
+
